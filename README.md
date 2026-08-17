@@ -1,4 +1,4 @@
-# Student Performance EDA
+# Student Performance Analysis
 
 Exploratory Data Analysis of student performance data using Python, focusing on academic scores, demographics, family context, and study-related factors.
 
@@ -126,14 +126,3 @@ The notebook also includes analysis of relationships between academic performanc
 - **Matplotlib**
 - **Seaborn**
 - **Jupyter Notebook**
-
-## Project Structure
-
-```text
-student-performance-eda/
-│
-├── student_performance_eda_improved_final.ipynb
-├── README.md
-├── student_performance_business_report.pdf
-├── student_performance_business_presentation.pptx
-└── eda_charts/
